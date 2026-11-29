@@ -1,7 +1,7 @@
 {
   "version": 1,
   "query": "macbook pro m3 pro",
-  "checkedAt": "2026-11-28T17:25:57.099Z",
+  "checkedAt": "2026-11-29T17:29:55.081Z",
   "products": {
     "SMBP156P1114181SC": {
       "id": "SMBP156P1114181SC",
@@ -371,8 +371,8 @@
       "id": "SMBP158P1218181SB",
       "title": "MacBook Pro 15,6/M3 Pro (12-CPU 18-GPU)/18GB Ram/1TB SSD/14\"/Silver/B",
       "price": 1360,
-      "online": 2,
-      "lastKnownOnline": 2
+      "online": 1,
+      "lastKnownOnline": 1
     },
     "SMBP158P1218181SA": {
       "id": "SMBP158P1218181SA",
@@ -392,8 +392,8 @@
       "id": "SMBP158P1218181BB",
       "title": "MacBook Pro 15,6/M3 Pro (12-CPU 18-GPU)/18GB Ram/1TB SSD/14\"/SB/B",
       "price": 1345,
-      "online": 1,
-      "lastKnownOnline": 1
+      "online": 2,
+      "lastKnownOnline": 2
     },
     "SMBP158P1218181BA": {
       "id": "SMBP158P1218181BA",
@@ -1029,8 +1029,8 @@
       "id": "SMBPM157P121836512BB",
       "title": "MacBook Pro 15,7/M3 Pro (12-CPU 18-GPU)/36GB Ram/512GB SSD/16\"/SB/B",
       "price": 1610,
-      "online": 0,
-      "lastKnownOnline": 0
+      "online": 1,
+      "lastKnownOnline": 1
     },
     "SMBPM157P121836512BA": {
       "id": "SMBPM157P121836512BA",
@@ -1061,6 +1061,17 @@
       "lastKnownOnline": 1
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "key": "2026-11-29T17:29:55.081Z:restock:SMBPM157P121836512BB",
+      "kind": "restock",
+      "product": {
+        "id": "SMBPM157P121836512BB",
+        "title": "MacBook Pro 15,7/M3 Pro (12-CPU 18-GPU)/36GB Ram/512GB SSD/16\"/SB/B",
+        "price": 1610,
+        "online": 1
+      }
+    }
+  ],
   "lastAttemptAt": "2026-11-29T17:29:48.050Z"
 }
