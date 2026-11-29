@@ -1061,17 +1061,6 @@
       "lastKnownOnline": 1
     }
   },
-  "pending": [
-    {
-      "key": "2026-11-29T17:29:55.081Z:restock:SMBPM157P121836512BB",
-      "kind": "restock",
-      "product": {
-        "id": "SMBPM157P121836512BB",
-        "title": "MacBook Pro 15,7/M3 Pro (12-CPU 18-GPU)/36GB Ram/512GB SSD/16\"/SB/B",
-        "price": 1610,
-        "online": 1
-      }
-    }
-  ],
+  "pending": [],
   "lastAttemptAt": "2026-11-29T17:29:48.050Z"
 }
