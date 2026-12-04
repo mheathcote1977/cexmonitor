@@ -1,7 +1,7 @@
 {
   "version": 1,
   "query": "macbook pro m3 pro",
-  "checkedAt": "2026-12-03T11:05:29.699Z",
+  "checkedAt": "2026-12-04T17:48:14.524Z",
   "products": {
     "SMBP156P1114181SC": {
       "id": "SMBP156P1114181SC",
@@ -175,8 +175,8 @@
       "id": "SMBP156P111418512BB",
       "title": "MacBook Pro 15,6/M3 Pro (11-CPU 14-GPU)/18GB Ram/512GB SSD/14\"/SB/B",
       "price": 1000,
-      "online": 1,
-      "lastKnownOnline": 1
+      "online": 0,
+      "lastKnownOnline": 0
     },
     "SMBP156P111418512BA": {
       "id": "SMBP156P111418512BA",
@@ -1029,8 +1029,8 @@
       "id": "SMBPM157P121836512BB",
       "title": "MacBook Pro 15,7/M3 Pro (12-CPU 18-GPU)/36GB Ram/512GB SSD/16\"/SB/B",
       "price": 1610,
-      "online": 1,
-      "lastKnownOnline": 1
+      "online": 0,
+      "lastKnownOnline": 0
     },
     "SMBPM157P121836512BA": {
       "id": "SMBPM157P121836512BA",
