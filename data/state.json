@@ -1061,17 +1061,6 @@
       "lastKnownOnline": 1
     }
   },
-  "pending": [
-    {
-      "key": "2026-12-05T17:50:34.481Z:restock:SMBP156P111418512BB",
-      "kind": "restock",
-      "product": {
-        "id": "SMBP156P111418512BB",
-        "title": "MacBook Pro 15,6/M3 Pro (11-CPU 14-GPU)/18GB Ram/512GB SSD/14\"/SB/B",
-        "price": 1000,
-        "online": 1
-      }
-    }
-  ],
+  "pending": [],
   "lastAttemptAt": "2026-12-05T17:50:27.272Z"
 }
